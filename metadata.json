@@ -1,0 +1,6 @@
+{
+  "name": "Minimal Tasklist",
+  "description": "Website pencatat tugas kuliah dan harian bertanggal dengan tampilan bento modern, Pomodoro timer, kalender tenggat, dan notifikasi pengingat web responsif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
